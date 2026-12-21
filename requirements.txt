@@ -1,0 +1,8 @@
+# Implementación 100% con librería estándar de Python (no requiere dependencias externas).
+# El clasificador Multinomial Naïve Bayes (src/naive_bayes.py) y las métricas (src/metrics.py)
+# funcionan únicamente con módulos nativos: math, re, random, collections, pathlib.
+#
+# Dependencia opcional únicamente para generar la imagen results/confusion_matrix.png
+# (el script usa matplotlib si está instalado, o Pillow como respaldo):
+# matplotlib>=3.8.0
+# pillow>=10.0.0
