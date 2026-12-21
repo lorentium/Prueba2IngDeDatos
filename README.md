@@ -134,3 +134,4 @@ Con partición estratificada **80/20** (`seed = 42`) y suavizado de Laplace ($\a
 ---
 
 ## 6. Video Demostrativo
+https://drive.google.com/file/d/1vRZ3f227bhJrFonob0DhmkAwWXZFfEVw/view?usp=sharing
